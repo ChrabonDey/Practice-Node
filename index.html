@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        body{
+            display: flex;
+            justify-content: center;
+            box-sizing: border-box;
+            min-height: 100vh;
+        }
+        #decrement{
+           padding:20px;
+           background-color: red;
+           color:white;
+           border-radius:20px;
+           box-shadow: inset;
+           cursor:pointer;
+        }
+        #increment{
+           padding:20px;
+           background-color: green;
+           color:white;
+           border-radius:20px;
+           box-shadow: inset;
+           cursor:pointer;
+        }
+        #count{
+             font-size: large;
+             text-align: center;
+
+        }
+        .box{
+            display:flex;
+            justify-content: center;
+            align-items: center;
+            gap:30px;
+            border:1px solid green;
+            padding:20px;
+            border-radius:50px;
+
+        }
+
+    </style>
+</head>
+<body>
+  <div class="box
+  ">
+     <button id="decrement">
+        decrement
+     </button>
+     <h2 id="count">0</h2>
+     <button id="increment">Increment</button>
+  </div>
+
+  <script>
+    const button=document.getElementById("decrement")
+    const button1=document.getElementById('increment')
+    const count=document.getElementById("count")
+    let sum=0;
+
+    button1.addEventListener('click',()=>{
+         sum=sum+1;
+         count.innerText=sum;
+            
+    })
+    button.addEventListener('click',()=>{
+         sum=sum-1;
+         if(sum<0){
+            sum=0
+         }
+         count.innerText=sum;
+            
+    })
+
+  </script>
+</body>
+</html>
